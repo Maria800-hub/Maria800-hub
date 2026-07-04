@@ -31,4 +31,4 @@ I'm a Computer Science student at UET Lahore passionate about building modern mo
 ## 📫 Contact
 
 - 📧 Email: mariasubhan789@gmail.com
-- 💼 LinkedIn: *(We'll add this tomorrow)*
+- 💼 LinkedIn: https://www.linkedin.com/in/maria-subhan-6454ab398/
