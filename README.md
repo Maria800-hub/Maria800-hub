@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Maria Subhan
 
-<!--
-**Maria800-hub/Maria800-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Developer | Computer Science Student | AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student at UET Lahore passionate about building modern mobile applications using Flutter and Firebase. I enjoy solving real-world problems through software and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Current Focus
+
+-  Building Flutter Applications
+-  Exploring AI-powered Mobile Apps
+- Firebase Integration
+-  Learning Clean Architecture & State Management
+
+---
+
+## 🛠 Tech Stack
+
+- Flutter
+- Dart
+- Firebase
+- Python
+- ASP.NET MVC
+- SQL Server
+- Git & GitHub
+- REST APIs
+
+---
+
+## 📫 Contact
+
+- 📧 Email: mariasubhan789@gmail.com
+- 💼 LinkedIn: *(We'll add this tomorrow)*
