@@ -1,5 +1,5 @@
 
-# Hi 👋, I'm Maria
+# Hi, I'm Maria Subhan
 
 ### AI Automation Developer | Software Developer | Computer Science Student
 
